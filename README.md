@@ -1,4 +1,9 @@
-# BetterNick
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+
+---
+
+## BetterNick
 [![](https://poggit.pmmp.io/shield.state/BetterNick)](https://poggit.pmmp.io/p/BetterNick)
 ### 💡 Feature
 • Set/Unset Nickname                                    
@@ -12,7 +17,7 @@
 • Nickname Maximum Length Limit                                    
 • Sound                                    
 • Similarity Check            
-- Block nickname too similar to existing player names                                    
+• Block nickname too similar to existing player names                                    
 ### ⚙️ Commands
 | Commands | Description |
 |---------|-------------|
